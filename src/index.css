@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", "Inter", system-ui, sans-serif;
+  --color-primary: #C1272D;
+  --color-secondary: #1A1A1A;
+  --color-accent: #F3F4F6;
+}
+
+:root {
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #1A1A1A;
+  line-height: 1.6;
+}
+
+/* Nâng cấp nút bấm với Spacing & Typography tốt hơn */
+.btn-primary {
+  @apply bg-[var(--color-primary)] text-white px-10 py-3 rounded-md 
+         hover:bg-red-700 transition-all duration-300 cursor-pointer
+         active:scale-95 shadow-lg hover:shadow-xl
+         font-bold uppercase tracking-wider text-sm;
+}
+
+.admin-sidebar-item {
+  @apply flex items-center gap-4 px-6 py-4 text-gray-400 hover:bg-gray-800 hover:text-white transition-all cursor-pointer font-semibold;
+}
+
+.section-title {
+  @apply text-4xl font-black italic border-l-8 border-primary pl-6 uppercase tracking-tighter leading-tight;
+}
